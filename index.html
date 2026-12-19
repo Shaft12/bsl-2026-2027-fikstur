@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basketbol Süper Ligi 2026-2027 Fikstür Takvimi (.ics) — Google &amp; Apple Takvim</title>
+  <meta name="description" content="2026-2027 Türkiye Sigorta Basketbol Süper Ligi (BSL) tüm takımların maç fikstürünü Google Takvim, Apple Takvim (iPhone) ve Outlook'a tek tıkla ekleyin veya .ics olarak indirin.">
+  <meta name="keywords" content="Basketbol Süper Ligi 2026-2027 fikstür, BSL Google Takvim ekle, BSL fikstür ics indir, Apple Takvim BSL, Türkiye Sigorta Basketbol Süper Ligi maç takvimi">
+  <meta property="og:title" content="Basketbol Süper Ligi 2026-2027 Fikstür Takvimi (.ics)">
+  <meta property="og:description" content="BSL 2026-2027 sezonunun kalan tüm maçlarını (12–30. Hafta, 148 maç) Google Takvim, Apple Takvim ve Outlook'a tek tıkla ekleyin.">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-soft: #162033;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --accent-hover: #ea580c;
+      --blue: #3b82f6;
+      --blue-hover: #2563eb;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.15);
+      color: #fdba74;
+      border: 1px solid rgba(249, 115, 22, 0.35);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    }
+    .card h2 {
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--blue);
+      color: #fff;
+    }
+    .btn-secondary:hover { background: var(--blue-hover); }
+    .btn-outline {
+      background: var(--card-soft);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-outline:hover {
+      border-color: #64748b;
+      background: #243249;
+    }
+    .url-box {
+      display: flex;
+      gap: 0.5rem;
+      align-items: stretch;
+      background: #0b1220;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.4rem;
+    }
+    .url-box input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #cbd5e1;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      padding: 0.45rem 0.6rem;
+      outline: none;
+      min-width: 0;
+    }
+    .copy-btn {
+      background: #334155;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+    .copy-btn:hover { background: #475569; }
+    .copy-btn.copied { background: var(--green); }
+    .info-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      color: #cbd5e1;
+      font-size: 0.95rem;
+    }
+    .info-list li {
+      padding-left: 1.35rem;
+      position: relative;
+    }
+    .info-list li::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 700;
+      position: absolute;
+      left: 0.2rem;
+    }
+    .steps {
+      display: grid;
+      gap: 0.85rem;
+    }
+    .step {
+      background: var(--card-soft);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      border-radius: 12px;
+      padding: 0.95rem 1.1rem;
+      font-size: 0.93rem;
+      color: #cbd5e1;
+    }
+    .step strong { color: var(--text); }
+    .teams {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .team-tag {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      color: #e2e8f0;
+      font-size: 0.84rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 2rem;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 520px) {
+      .url-box { flex-direction: column; }
+      .copy-btn { width: 100%; padding: 0.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">2026–2027 Normal Sezon • 12–30. Hafta</span>
+      <h1>🏀 Basketbol Süper Ligi Takvim Fikstürü</h1>
+      <p class="subtitle">
+        Türkiye Sigorta Basketbol Süper Ligi (BSL) 2026–2027 sezonunun kalan <strong>148 karşılaşmasını</strong> salon bilgileriyle birlikte Google Takvim, Apple Takvim ve Outlook'a ücretsiz ekleyin.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>⚡ Tek Tıkla Takvime Ekle veya İndir</h2>
+      <div class="btn-grid">
+        <a id="google-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener">
+          Google Takvim'e Ekle
+        </a>
+        <a id="apple-btn" class="btn btn-secondary" href="#">
+          Apple / Outlook Abone Ol
+        </a>
+        <a id="download-btn" class="btn btn-outline" href="./bsl_2026_2027_fikstur.ics" download="bsl_2026_2027_fikstur.ics">
+          .ics Dosyasını İndir
+        </a>
+      </div>
+
+      <label for="ics-url" style="display:block; font-size:0.84rem; color:var(--muted); margin-bottom:0.4rem;">
+        Canlı Abonelik (iCal / URL) Adresi:
+      </label>
+      <div class="url-box">
+        <input id="ics-url" type="text" readonly value="">
+        <button id="copy-btn" class="copy-btn" type="button">Kopyala</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>📅 Takvim İçeriği ve Güncelleme Notları</h2>
+      <ul class="info-list">
+        <li><strong>Kapsam:</strong> 20 Aralık 2026 (12. Hafta) – 8 Mayıs 2027 (30. Hafta) arası 16 takımın toplam 148 normal sezon maçı ve salon bilgileri.</li>
+        <li><strong>Kesin Saatli Haftalar (12–15. Hafta):</strong> TBF tarafından açıklanan resmi gün ve saatler Türkiye saatine (TSİ / GMT+3) göre 2 saatlik etkinlik olarak işlenmiştir.</li>
+        <li><strong>Taslak Haftalar (16–30. Hafta):</strong> TBF kesin gün ve saatleri haftalar yaklaştıkça açıkladığı için bu maçlar ilgili hafta sonunun Cumartesi gününe tam gün etkinliği olarak eklenmiştir.</li>
+        <li><strong>Otomatik Güncelleme:</strong> Dosya indirmek yerine URL ile abone olursanız, TBF yeni haftaların saatlerini açıklayıp dosya güncellendiğinde maçlar takviminizde otomatik yenilenir.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>📱 Manuel Ekleme Adımları</h2>
+      <div class="steps">
+        <div class="step">
+          <strong>Google Takvim (Web):</strong> Sol menüde <em>Diğer takvimler (+)</em> &gt; <em>URL ile</em> seçeneğine tıklayın, yukarıdaki adresi yapıştırıp <strong>Takvim ekle</strong> deyin.
+        </div>
+        <div class="step">
+          <strong>iPhone / iPad (Apple Takvim):</strong> <em>Ayarlar &gt; Uygulamalar &gt; Takvim &gt; Takvim Hesapları &gt; Hesap Ekle &gt; Diğer &gt; Abone Olunan Takvim Ekle</em> ekranına adresi yapıştırın.
+        </div>
+        <div class="step">
+          <strong>Microsoft Outlook:</strong> <em>Takvim ekle &gt; Web'den abone ol</em> menüsüne yukarıdaki adresi yapıştırıp kaydedin.
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🏟️ Fikstürde Yer Alan 16 Takım</h2>
+      <div class="teams">
+        <span class="team-tag">Aliağa Petkim Spor</span>
+        <span class="team-tag">Anadolu Efes</span>
+        <span class="team-tag">Bahçeşehir Koleji</span>
+        <span class="team-tag">Bandırma Bordo</span>
+        <span class="team-tag">Beşiktaş</span>
+        <span class="team-tag">Biotekno Körfez Basket</span>
+        <span class="team-tag">Bursaspor</span>
+        <span class="team-tag">Çayırova Belediyesi</span>
+        <span class="team-tag">Denizli Basket</span>
+        <span class="team-tag">Esenler Erokspor</span>
+        <span class="team-tag">Fenerbahçe</span>
+        <span class="team-tag">Galatasaray</span>
+        <span class="team-tag">Karşıyaka</span>
+        <span class="team-tag">TOFAŞ</span>
+        <span class="team-tag">Trabzonspor</span>
+        <span class="team-tag">Türk Telekom</span>
+      </div>
+    </section>
+
+    <footer>
+      <p>Topluluk projesi — Resmi TBF duyurularına göre güncellenir. <a id="repo-link" href="https://github.com" target="_blank" rel="noopener">GitHub Deposu</a></p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      let base = window.location.href.split("#")[0].split("?")[0];
+      if (base.endsWith("index.html")) {
+        base = base.slice(0, -"index.html".length);
+      }
+      if (!base.endsWith("/")) {
+        base += "/";
+      }
+
+      const icsUrl = base + "bsl_2026_2027_fikstur.ics";
+      const webcalUrl = icsUrl.replace(/^https?:\/\//i, "webcal://");
+      const googleUrl = "https://calendar.google.com/calendar/render?cid=" + encodeURIComponent(webcalUrl);
+
+      document.getElementById("ics-url").value = icsUrl;
+      document.getElementById("google-btn").href = googleUrl;
+      document.getElementById("apple-btn").href = webcalUrl;
+
+      // Auto-detect GitHub repo URL when hosted on *.github.io/<repo>/
+      const hostMatch = window.location.hostname.match(/^([^.]+)\.github\.io$/i);
+      if (hostMatch) {
+        const user = hostMatch[1];
+        const parts = window.location.pathname.split("/").filter(Boolean);
+        if (parts.length > 0) {
+          document.getElementById("repo-link").href = "https://github.com/" + user + "/" + parts[0];
+        }
+      }
+
+      const copyBtn = document.getElementById("copy-btn");
+      copyBtn.addEventListener("click", function () {
+        const input = document.getElementById("ics-url");
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(input.value).then(showCopied);
+        } else {
+          input.select();
+          document.execCommand("copy");
+          showCopied();
+        }
+      });
+
+      function showCopied() {
+        copyBtn.textContent = "Kopyalandı ✓";
+        copyBtn.classList.add("copied");
+        setTimeout(function () {
+          copyBtn.textContent = "Kopyala";
+          copyBtn.classList.remove("copied");
+        }, 2000);
+      }
+    })();
+  </script>
+</body>
+</html>

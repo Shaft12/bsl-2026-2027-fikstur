@@ -1,0 +1,1488 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Gemini//BSL 2026-2027 Tam Sezon Fiksturu//TR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Basketbol Süper Ligi 2026-2027
+X-WR-TIMEZONE:Europe/Istanbul
+BEGIN:VEVENT
+UID:bsl-2026-27-w12-001@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:TOFAŞ - Çayırova Belediyesi (BSL 12. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 12. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w12-002@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Fenerbahçe - Türk Telekom (BSL 12. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 12. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w12-003@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Anadolu Efes - Bahçeşehir Koleji (BSL 12. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 12. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w12-004@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261220T173000Z
+DTEND:20261220T193000Z
+SUMMARY:Esenler Erokspor - Beşiktaş (BSL 12. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 12. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-005@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261225T160000Z
+DTEND:20261225T180000Z
+SUMMARY:Bahçeşehir Koleji - Trabzonspor (BSL 13. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-006@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+SUMMARY:Denizli Basket - Fenerbahçe (BSL 13. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-007@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:Galatasaray - Türk Telekom (BSL 13. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-008@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261226T140000Z
+DTEND:20261226T160000Z
+SUMMARY:Bursaspor - Aliağa Petkim Spor (BSL 13. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-009@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:Beşiktaş - Biotekno Körfez Basket (BSL 13. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-010@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:Çayırova Belediyesi - Anadolu Efes (BSL 13. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-011@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261227T123000Z
+DTEND:20261227T143000Z
+SUMMARY:Karşıyaka - TOFAŞ (BSL 13. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w13-012@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20261227T150000Z
+DTEND:20261227T170000Z
+SUMMARY:Bandırma Bordo - Esenler Erokspor (BSL 13. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 13. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-013@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270101T160000Z
+DTEND:20270101T180000Z
+SUMMARY:Biotekno Körfez Basket - Bandırma Bordo (BSL 14. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-014@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270102T100000Z
+DTEND:20270102T120000Z
+SUMMARY:Esenler Erokspor - Denizli Basket (BSL 14. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-015@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:Fenerbahçe - Galatasaray (BSL 14. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-016@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Türk Telekom - Bahçeşehir Koleji (BSL 14. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-017@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:TOFAŞ - Bursaspor (BSL 14. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-018@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270103T100000Z
+DTEND:20270103T120000Z
+SUMMARY:Aliağa Petkim Spor - Beşiktaş (BSL 14. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-019@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270103T123000Z
+DTEND:20270103T143000Z
+SUMMARY:Anadolu Efes - Karşıyaka (BSL 14. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w14-020@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270103T150000Z
+DTEND:20270103T170000Z
+SUMMARY:Trabzonspor - Çayırova Belediyesi (BSL 14. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 14. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-021@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270109T100000Z
+DTEND:20270109T120000Z
+SUMMARY:Karşıyaka - Trabzonspor (BSL 15. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-022@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270109T123000Z
+DTEND:20270109T143000Z
+SUMMARY:Beşiktaş - TOFAŞ (BSL 15. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-023@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:Bursaspor - Anadolu Efes (BSL 15. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-024@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270109T173000Z
+DTEND:20270109T193000Z
+SUMMARY:Esenler Erokspor - Fenerbahçe (BSL 15. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-025@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270110T100000Z
+DTEND:20270110T120000Z
+SUMMARY:Çayırova Belediyesi - Türk Telekom (BSL 15. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-026@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270110T123000Z
+DTEND:20270110T143000Z
+SUMMARY:Denizli Basket - Biotekno Körfez Basket (BSL 15. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-027@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270110T150000Z
+DTEND:20270110T170000Z
+SUMMARY:Bahçeşehir Koleji - Galatasaray (BSL 15. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w15-028@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART:20270110T173000Z
+DTEND:20270110T193000Z
+SUMMARY:Bandırma Bordo - Aliağa Petkim Spor (BSL 15. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 15. Hafta karşılaşması.
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-029@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Beşiktaş - Anadolu Efes (BSL 16. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-030@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Karşıyaka - Türk Telekom (BSL 16. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-031@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Esenler Erokspor - Biotekno Körfez Basket (BSL 16. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-032@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Denizli Basket - Aliağa Petkim Spor (BSL 16. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-033@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Bandırma Bordo - TOFAŞ (BSL 16. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-034@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Çayırova Belediyesi - Galatasaray (BSL 16. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-035@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Fenerbahçe - Bahçeşehir Koleji (BSL 16. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w16-036@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Bursaspor - Trabzonspor (BSL 16. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 16. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-037@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Türk Telekom - Bursaspor (BSL 17. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-038@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Anadolu Efes - Bandırma Bordo (BSL 17. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-039@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Biotekno Körfez Basket - Fenerbahçe (BSL 17. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-040@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Trabzonspor - Beşiktaş (BSL 17. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-041@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Galatasaray - Karşıyaka (BSL 17. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-042@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Aliağa Petkim Spor - Esenler Erokspor (BSL 17. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-043@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Bahçeşehir Koleji - Çayırova Belediyesi (BSL 17. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w17-044@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:TOFAŞ - Denizli Basket (BSL 17. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 17. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-045@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Fenerbahçe - Çayırova Belediyesi (BSL 18. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-046@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Biotekno Körfez Basket - Aliağa Petkim Spor (BSL 18. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-047@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Bursaspor - Galatasaray (BSL 18. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-048@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Beşiktaş - Türk Telekom (BSL 18. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-049@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Denizli Basket - Anadolu Efes (BSL 18. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-050@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Karşıyaka - Bahçeşehir Koleji (BSL 18. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-051@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Bandırma Bordo - Trabzonspor (BSL 18. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w18-052@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Esenler Erokspor - TOFAŞ (BSL 18. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 18. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-053@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Çayırova Belediyesi - Karşıyaka (BSL 19. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-054@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Bahçeşehir Koleji - Bursaspor (BSL 19. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-055@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:TOFAŞ - Biotekno Körfez Basket (BSL 19. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-056@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Anadolu Efes - Esenler Erokspor (BSL 19. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-057@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Trabzonspor - Denizli Basket (BSL 19. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-058@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Türk Telekom - Bandırma Bordo (BSL 19. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-059@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Galatasaray - Beşiktaş (BSL 19. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w19-060@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Aliağa Petkim Spor - Fenerbahçe (BSL 19. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 19. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-061@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Fenerbahçe - Karşıyaka (BSL 20. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-062@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bandırma Bordo - Galatasaray (BSL 20. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-063@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Aliağa Petkim Spor - TOFAŞ (BSL 20. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-064@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Biotekno Körfez Basket - Anadolu Efes (BSL 20. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-065@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Esenler Erokspor - Trabzonspor (BSL 20. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-066@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Denizli Basket - Türk Telekom (BSL 20. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-067@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Bursaspor - Çayırova Belediyesi (BSL 20. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w20-068@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Beşiktaş - Bahçeşehir Koleji (BSL 20. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 20. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-069@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:TOFAŞ - Fenerbahçe (BSL 21. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-070@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Galatasaray - Denizli Basket (BSL 21. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-071@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Anadolu Efes - Aliağa Petkim Spor (BSL 21. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-072@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Karşıyaka - Bursaspor (BSL 21. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-073@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Trabzonspor - Biotekno Körfez Basket (BSL 21. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-074@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Bahçeşehir Koleji - Bandırma Bordo (BSL 21. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-075@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Çayırova Belediyesi - Beşiktaş (BSL 21. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w21-076@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Türk Telekom - Esenler Erokspor (BSL 21. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 21. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-077@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Esenler Erokspor - Galatasaray (BSL 22. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-078@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Beşiktaş - Karşıyaka (BSL 22. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-079@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Biotekno Körfez Basket - Türk Telekom (BSL 22. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-080@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:TOFAŞ - Anadolu Efes (BSL 22. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-081@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Denizli Basket - Bahçeşehir Koleji (BSL 22. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-082@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Fenerbahçe - Bursaspor (BSL 22. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-083@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Aliağa Petkim Spor - Trabzonspor (BSL 22. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w22-084@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Bandırma Bordo - Çayırova Belediyesi (BSL 22. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 22. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-085@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Bursaspor - Beşiktaş (BSL 23. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-086@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Karşıyaka - Bandırma Bordo (BSL 23. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-087@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Türk Telekom - Aliağa Petkim Spor (BSL 23. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-088@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Anadolu Efes - Fenerbahçe (BSL 23. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-089@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Trabzonspor - TOFAŞ (BSL 23. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-090@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Galatasaray - Biotekno Körfez Basket (BSL 23. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-091@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Bahçeşehir Koleji - Esenler Erokspor (BSL 23. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w23-092@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Çayırova Belediyesi - Denizli Basket (BSL 23. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 23. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-093@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Anadolu Efes - Trabzonspor (BSL 24. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-094@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Biotekno Körfez Basket - Bahçeşehir Koleji (BSL 24. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-095@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:TOFAŞ - Türk Telekom (BSL 24. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-096@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Esenler Erokspor - Çayırova Belediyesi (BSL 24. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-097@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Bandırma Bordo - Bursaspor (BSL 24. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-098@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Aliağa Petkim Spor - Galatasaray (BSL 24. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-099@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Denizli Basket - Karşıyaka (BSL 24. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w24-100@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Fenerbahçe - Beşiktaş (BSL 24. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 24. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-101@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bursaspor - Denizli Basket (BSL 25. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-102@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Çayırova Belediyesi - Biotekno Körfez Basket (BSL 25. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-103@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Trabzonspor - Fenerbahçe (BSL 25. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-104@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Karşıyaka - Esenler Erokspor (BSL 25. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-105@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Türk Telekom - Anadolu Efes (BSL 25. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-106@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Galatasaray - TOFAŞ (BSL 25. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-107@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Beşiktaş - Bandırma Bordo (BSL 25. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w25-108@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Bahçeşehir Koleji - Aliağa Petkim Spor (BSL 25. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 25. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-109@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Denizli Basket - Beşiktaş (BSL 26. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-110@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Biotekno Körfez Basket - Karşıyaka (BSL 26. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-111@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Aliağa Petkim Spor - Çayırova Belediyesi (BSL 26. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-112@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Fenerbahçe - Bandırma Bordo (BSL 26. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-113@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:TOFAŞ - Bahçeşehir Koleji (BSL 26. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-114@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Anadolu Efes - Galatasaray (BSL 26. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-115@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Esenler Erokspor - Bursaspor (BSL 26. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w26-116@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Trabzonspor - Türk Telekom (BSL 26. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 26. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-117@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Çayırova Belediyesi - TOFAŞ (BSL 27. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-118@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Karşıyaka - Aliağa Petkim Spor (BSL 27. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-119@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bahçeşehir Koleji - Anadolu Efes (BSL 27. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-120@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bursaspor - Biotekno Körfez Basket (BSL 27. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-121@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Türk Telekom - Fenerbahçe (BSL 27. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-122@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Beşiktaş - Esenler Erokspor (BSL 27. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-123@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Galatasaray - Trabzonspor (BSL 27. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w27-124@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Bandırma Bordo - Denizli Basket (BSL 27. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 27. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-125@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Esenler Erokspor - Bandırma Bordo (BSL 28. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-126@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Trabzonspor - Bahçeşehir Koleji (BSL 28. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-127@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Anadolu Efes - Çayırova Belediyesi (BSL 28. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-128@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Türk Telekom - Galatasaray (BSL 28. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-129@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:TOFAŞ - Karşıyaka (BSL 28. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-130@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Fenerbahçe - Denizli Basket (BSL 28. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-131@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Aliağa Petkim Spor - Bursaspor (BSL 28. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w28-132@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Biotekno Körfez Basket - Beşiktaş (BSL 28. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 28. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-133@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Beşiktaş - Aliağa Petkim Spor (BSL 29. Hafta)
+LOCATION:Beşiktaş GAİN Spor Kompleksi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-134@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Galatasaray - Fenerbahçe (BSL 29. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-135@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Karşıyaka - Anadolu Efes (BSL 29. Hafta)
+LOCATION:Mustafa Kemal Atatürk Karşıyaka Spor Salonu\, İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-136@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bursaspor - TOFAŞ (BSL 29. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-137@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Çayırova Belediyesi - Trabzonspor (BSL 29. Hafta)
+LOCATION:Çayırova Belediyesi Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-138@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bahçeşehir Koleji - Türk Telekom (BSL 29. Hafta)
+LOCATION:Sinan Erdem Spor Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-139@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Bandırma Bordo - Biotekno Körfez Basket (BSL 29. Hafta)
+LOCATION:Bandırma Onyedi Eylül Üniversitesi Spor Salonu\, Balıkesir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w29-140@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Denizli Basket - Esenler Erokspor (BSL 29. Hafta)
+LOCATION:Pamukkale Üniversitesi Spor Salonu\, Denizli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 29. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-141@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Trabzonspor - Karşıyaka (BSL 30. Hafta)
+LOCATION:Hayri Gür Spor Salonu\, Trabzon
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-142@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:TOFAŞ - Beşiktaş (BSL 30. Hafta)
+LOCATION:Tofaş Spor Salonu\, Bursa
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-143@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Biotekno Körfez Basket - Denizli Basket (BSL 30. Hafta)
+LOCATION:Muradiye Spor Kompleksi\, Kocaeli
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-144@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Türk Telekom - Çayırova Belediyesi (BSL 30. Hafta)
+LOCATION:Ankara Spor Salonu\, Ankara
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-145@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Fenerbahçe - Esenler Erokspor (BSL 30. Hafta)
+LOCATION:Ülker Spor ve Etkinlik Salonu\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-146@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Galatasaray - Bahçeşehir Koleji (BSL 30. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-147@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Aliağa Petkim Spor - Bandırma Bordo (BSL 30. Hafta)
+LOCATION:ENKA Spor Salonu\, Aliağa/İzmir
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:bsl-2026-27-w30-148@bsl.tbf.tr
+DTSTAMP:20261219T171300Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Anadolu Efes - Bursaspor (BSL 30. Hafta)
+LOCATION:Basketbol Gelişim Merkezi\, İstanbul
+DESCRIPTION:Türkiye Sigorta Basketbol Süper Ligi 2026-2027 Sezonu 30. Hafta karşılaşması. Not: Kesin maç günü ve saati TBF tarafından haftalar yaklaştıkça açıklanacaktır (taslak hafta sonu tarihi).
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

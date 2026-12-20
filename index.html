@@ -196,14 +196,6 @@
       padding: 0.35rem 0.7rem;
       border-radius: 999px;
     }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 2rem;
-    }
-    footer a { color: #93c5fd; text-decoration: none; }
-    footer a:hover { text-decoration: underline; }
     @media (max-width: 520px) {
       .url-box { flex-direction: column; }
       .copy-btn { width: 100%; padding: 0.65rem; }
@@ -227,7 +219,7 @@
           Google Takvim'e Ekle
         </a>
         <a id="apple-btn" class="btn btn-secondary" href="#">
-          Apple / Outlook Abone Ol
+          Apple / Outlook'a Ekle
         </a>
         <a id="download-btn" class="btn btn-outline" href="./bsl_2026_2027_fikstur.ics" download="bsl_2026_2027_fikstur.ics">
           .ics Dosyasını İndir
@@ -235,7 +227,7 @@
       </div>
 
       <label for="ics-url" style="display:block; font-size:0.84rem; color:var(--muted); margin-bottom:0.4rem;">
-        Canlı Abonelik (iCal / URL) Adresi:
+        Takvim Bağlantısı (iCal / URL Adresi):
       </label>
       <div class="url-box">
         <input id="ics-url" type="text" readonly value="">
@@ -244,11 +236,11 @@
     </section>
 
     <section class="card">
-      <h2>📅 Takvim İçeriği ve Güncelleme Notları</h2>
+      <h2>📅 Takvim İçeriği ve Notlar</h2>
       <ul class="info-list">
         <li><strong>Kapsam:</strong> 20 Aralık 2026 (12. Hafta) – 8 Mayıs 2027 (30. Hafta) arası 16 takımın toplam 148 normal sezon maçı ve salon bilgileri.</li>
         <li><strong>Kesin Saatli Haftalar (12–15. Hafta):</strong> TBF tarafından açıklanan resmi gün ve saatler Türkiye saatine (TSİ / GMT+3) göre 2 saatlik etkinlik olarak işlenmiştir.</li>
-        <li><strong>Taslak Haftalar (16–30. Hafta):</strong> TBF kesin gün ve saatleri haftalar yaklaştıkça açıkladığı için bu maçlar ilgili hafta sonunun Cumartesi gününe tam gün etkinliği olarak eklenmiştir.</li>
+        <li><strong>Taslak Haftalar (16–30. Hafta):</strong> TBF kesin gün ve saatleri haftalar yaklaştıkça açıkladığı için bu maçlar ilgili hafta sonunun Cumartesi gününe tam gün etkinliği olarak eklenmiştir. Kesin maç günü ve saatlerini maç haftasında TBF'den kontrol etmeniz önerilir.</li>
       </ul>
     </section>
 
@@ -288,8 +280,6 @@
         <span class="team-tag">Türk Telekom</span>
       </div>
     </section>
-
-    <footer>
   </main>
 
   <script>
@@ -309,16 +299,6 @@
       document.getElementById("ics-url").value = icsUrl;
       document.getElementById("google-btn").href = googleUrl;
       document.getElementById("apple-btn").href = webcalUrl;
-
-      // Auto-detect GitHub repo URL when hosted on *.github.io/<repo>/
-      const hostMatch = window.location.hostname.match(/^([^.]+)\.github\.io$/i);
-      if (hostMatch) {
-        const user = hostMatch[1];
-        const parts = window.location.pathname.split("/").filter(Boolean);
-        if (parts.length > 0) {
-          document.getElementById("repo-link").href = "https://github.com/" + user + "/" + parts[0];
-        }
-      }
 
       const copyBtn = document.getElementById("copy-btn");
       copyBtn.addEventListener("click", function () {
